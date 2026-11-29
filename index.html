@@ -1770,6 +1770,44 @@ section[id],.section[id]{scroll-margin-top:96px}
 @media(max-width:950px){.hero-art .hero-mark-stage{width:min(78vw,350px)!important;height:350px!important}}
 @media(max-width:640px){.hero-art .hero-mark-stage{width:min(72vw,290px)!important;height:290px!important}}
 </style>
+<style id="hero-service-benefits">
+.hero{grid-template-rows:minmax(0,1fr)!important}
+.hero-service-art{height:100%!important;min-height:560px;transform:none!important;display:flex!important;align-items:center;justify-content:center}
+.hero-service-panel{position:relative;z-index:3;width:min(100%,620px);padding:25px;border:1px solid #2e342d;border-radius:28px;background:linear-gradient(145deg,rgba(22,26,21,.98),rgba(14,17,14,.98));box-shadow:0 28px 80px #0006,0 0 65px #7dff0009,inset 0 1px 0 #ffffff0c}
+.hero-service-heading>span{display:block;color:var(--yellow);font:700 10px var(--mono);letter-spacing:1.4px}
+.hero-service-heading h2{margin:13px 0 5px;color:var(--text);font-size:clamp(19px,1.7vw,25px);line-height:1.2;letter-spacing:-.6px}
+.hero-service-heading>p{margin:0 0 19px;color:#a6aaa2;font-size:12px;line-height:1.5}
+.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.service-card{min-width:0;min-height:145px;padding:17px;border:1px solid #30362f;border-radius:18px;background:linear-gradient(145deg,#171a17,#131613);display:flex;flex-direction:column;align-items:flex-start}
+.service-card-highlight{border-color:#47652e;background:linear-gradient(145deg,#172013,#131712)}
+.service-icon{width:43px;height:43px;margin-bottom:11px;border:1px solid #38591e;border-radius:14px;background:#192414;display:grid;place-items:center}
+.service-icon svg{width:24px;height:24px;fill:none;stroke:var(--yellow);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.service-label{font:700 9px var(--mono);letter-spacing:.6px;color:#92998e}
+.service-card h3{margin:9px 0 4px;color:#f4f4f1;font-size:16px;line-height:1.25;letter-spacing:-.2px}
+.service-card>p{margin:0;color:#adb2a9;font-size:11px;line-height:1.5}
+.hero-service-art .art-plus{z-index:1}
+@media(min-width:641px) and (max-width:950px){
+ .hero{height:auto!important;min-height:0!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;padding-top:72px;padding-bottom:76px}
+ .hero-copy{padding-top:0!important}
+ .hero-service-art{grid-row:2;height:auto!important;min-height:0;padding-top:24px}
+ .hero-service-panel{width:min(100%,660px)}
+ .hero-caption-row{grid-area:auto;left:6%;right:6%;bottom:18px;width:auto}
+}
+@media(max-width:640px){
+ .hero{height:auto!important;min-height:0!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;padding-bottom:44px}
+ .hero-service-art{grid-row:2;height:auto!important;min-height:0;margin-top:20px}
+ .hero-service-panel{width:100%;padding:18px;border-radius:22px}
+ .hero-service-heading h2{font-size:19px}
+ .hero-service-heading>p{margin-bottom:14px;font-size:11px}
+ .service-grid{grid-template-columns:minmax(0,1fr);gap:8px}
+ .service-card{min-height:80px;padding:12px;display:grid;grid-template-columns:42px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:11px;align-items:center}
+ .service-icon{grid-column:1;grid-row:1/4;width:40px;height:40px;margin:0;border-radius:13px}
+ .service-label{grid-column:2;grid-row:1;align-self:end;font-size:8px}
+ .service-card h3{grid-column:2;grid-row:2;margin:3px 0 2px;font-size:14px}
+ .service-card>p{grid-column:2;grid-row:3;font-size:10px;line-height:1.4}
+ .hero-caption-row{display:none!important}
+}
+</style>
 </head>
 <body>
 <header class="site-header">
@@ -1790,22 +1828,18 @@ section[id],.section[id]{scroll-margin-top:96px}
 <div class="hero-actions"><a class="button" href="#catalog">Обрати товар <span>→</span></a><a class="button secondary" href="#how">Як замовити</a></div>
 <div class="hero-foot"><i></i> ЗАРЯДИ ЗАВЧАСНО — МАЙ ЕНЕРГІЮ ПРО ЗАПАС</div>
 </div>
-<div aria-label="Фірмовий знак PowerMag" class="hero-art">
+<div aria-label="Переваги замовлення PowerMag" class="hero-art hero-service-art">
 <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-<span class="art-plus plus-one">+</span><span class="art-plus plus-two">+</span>
-<div class="logo-stage hero-mark-stage" aria-label="Фірмовий знак PowerMag"><img src="/powermag-mark.svg" alt="Логотип PowerMag" width="360" height="360"/></div>
-<div class="power-tag"><i class="status-dot"></i> ЗАРЯД ПОРУЧ</div>
-<div class="art-label">ПІДГОТУЙСЯ ДО ВІДКЛЮЧЕНЬ <span>↗</span></div>
+<span class="art-plus plus-one" aria-hidden="true">+</span><span class="art-plus plus-two" aria-hidden="true">+</span>
+<div class="hero-service-panel">
+<div class="hero-service-heading"><span>СЕРВІС POWERMAG</span><h2>Зручно на кожному етапі</h2><p>Від вибору товару до отримання замовлення</p></div>
+<div class="service-grid">
+<article class="service-card"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v11H3zM14 11h4l3 4v3h-7zM7.5 18.5a1.5 1.5 0 1 0 0 .01M18 18.5a1.5 1.5 0 1 0 0 .01"/></svg></span><span class="service-label">01 / ДОСТАВКА</span><h3>По Україні</h3><p>Нова пошта у зручне відділення</p></article>
+<article class="service-card"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9h.01M18 15h.01"/></svg></span><span class="service-label">02 / ОПЛАТА</span><h3>При отриманні</h3><p>Або перед відправленням після підтвердження</p></article>
+<article class="service-card"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 12 3.5 3.5L17 9"/></svg></span><span class="service-label">03 / ПІДТВЕРДЖЕННЯ</span><h3>Менеджер на зв’язку</h3><p>Підтвердить деталі замовлення</p></article>
+<article class="service-card service-card-highlight"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="m8.5 12 2.3 2.4 4.8-5"/></svg></span><span class="service-label">04 / ГАРАНТІЯ</span><h3>1 рік гарантії</h3><p>На всі товари PowerMag</p></article>
 </div>
-<div class="hero-caption-row" aria-label="Гасло PowerMag"><div class="hero-foot"><i></i> ЗАРЯДИ ЗАВЧАСНО — МАЙ ЕНЕРГІЮ ПРО ЗАПАС</div><div class="art-label">ПІДГОТУЙСЯ ДО ВІДКЛЮЧЕНЬ <span>↗</span></div></div>
-<div class="hero-benefits" aria-label="Переваги замовлення">
-  <div class="hero-benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h11v11H3zM14 11h4l3 4v3h-7zM7.5 18.5a1.5 1.5 0 1 0 0 .01M18 18.5a1.5 1.5 0 1 0 0 .01"/></svg><span>Доставка по Україні</span></div>
-  <div class="hero-benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9h.01M18 15h.01"/></svg><span>Оплата при отриманні</span></div>
-  <div class="hero-benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg><span>Або перед відправленням</span></div>
-  <div class="hero-benefit"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 2a15 15 0 0 0 5.5 5.5L16 13l5 2v4c0 1.1-.9 2-2 2C10.7 21 3 13.3 3 5c0-1.1.9-2 2-2z"/></svg><span>Менеджер підтвердить замовлення</span></div>
-  <div class="hero-catalog-count"><strong>🛡️ ГАРАНТІЯ НА ВСІ ТОВАРИ — 1 РІК</strong></div>
-</div>
-<a class="scroll-link" href="#catalog">↓</a>
+</div></div> <div class="hero-caption-row" aria-label="Гасло PowerMag"><div class="hero-foot"><i></i> ЗАРЯДИ ЗАВЧАСНО — МАЙ ЕНЕРГІЮ ПРО ЗАПАС</div><div class="art-label">ПІДГОТУЙСЯ ДО ВІДКЛЮЧЕНЬ <span>↗</span></div></div> <a class="scroll-link" href="#catalog">↓</a>
 </section>
 
 <section class="catalog section" id="catalog">
