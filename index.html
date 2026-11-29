@@ -1773,18 +1773,27 @@ section[id],.section[id]{scroll-margin-top:96px}
 <style id="hero-service-benefits">
 .hero{grid-template-rows:minmax(0,1fr)!important}
 .hero-service-art{height:100%!important;min-height:560px;transform:none!important;display:flex!important;align-items:center;justify-content:center}
-.hero-service-panel{position:relative;z-index:3;width:min(100%,620px);padding:25px;border:1px solid #2e342d;border-radius:28px;background:linear-gradient(145deg,rgba(22,26,21,.98),rgba(14,17,14,.98));box-shadow:0 28px 80px #0006,0 0 65px #7dff0009,inset 0 1px 0 #ffffff0c}
-.hero-service-heading>span{display:block;color:var(--yellow);font:700 10px var(--mono);letter-spacing:1.4px}
-.hero-service-heading h2{margin:13px 0 5px;color:var(--text);font-size:clamp(19px,1.7vw,25px);line-height:1.2;letter-spacing:-.6px}
-.hero-service-heading>p{margin:0 0 19px;color:#a6aaa2;font-size:12px;line-height:1.5}
-.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.service-card{min-width:0;min-height:145px;padding:17px;border:1px solid #30362f;border-radius:18px;background:linear-gradient(145deg,#171a17,#131613);display:flex;flex-direction:column;align-items:flex-start}
-.service-card-highlight{border-color:#47652e;background:linear-gradient(145deg,#172013,#131712)}
-.service-icon{width:43px;height:43px;margin-bottom:11px;border:1px solid #38591e;border-radius:14px;background:#192414;display:grid;place-items:center}
-.service-icon svg{width:24px;height:24px;fill:none;stroke:var(--yellow);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.service-label{font:700 9px var(--mono);letter-spacing:.6px;color:#92998e}
-.service-card h3{margin:9px 0 4px;color:#f4f4f1;font-size:16px;line-height:1.25;letter-spacing:-.2px}
-.service-card>p{margin:0;color:#adb2a9;font-size:11px;line-height:1.5}
+.hero-service-panel{position:relative;z-index:3;width:min(100%,620px);padding:22px 22px 17px;border:1px solid #30362e;border-radius:28px;background:linear-gradient(145deg,rgba(20,24,20,.98),rgba(13,16,14,.98));box-shadow:0 28px 80px #0006,0 0 65px #7dff0009,inset 0 1px 0 #ffffff0c}
+.hero-service-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;padding-bottom:16px;border-bottom:1px solid #292e29}
+.hero-service-heading{min-width:0}
+.hero-service-heading>span{display:block;color:var(--yellow);font:700 9px var(--mono);letter-spacing:1.5px}
+.hero-service-heading h2{margin:10px 0 4px;color:var(--text);font-size:clamp(20px,1.8vw,25px);line-height:1.16;letter-spacing:-.65px}
+.hero-service-heading>p{margin:0;color:#a6aaa2;font-size:11px;line-height:1.45}
+.service-head-pill{flex:0 0 auto;display:flex;align-items:center;gap:7px;padding:8px 10px;border:1px solid #343a30;border-radius:999px;background:#10130f;color:#aeb5a8;font:8px var(--mono);letter-spacing:.5px;white-space:nowrap}
+.service-head-pill i{width:18px;height:18px;display:grid;place-items:center;border-radius:50%;background:#203019;color:var(--yellow);font:700 11px var(--sans);font-style:normal}
+.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.service-card{position:relative;isolation:isolate;overflow:hidden;min-width:0;min-height:142px;padding:14px;border:1px solid #30372e;border-radius:18px;background:linear-gradient(145deg,#171b17,#121512 72%);display:grid;grid-template-columns:42px minmax(0,1fr);grid-template-rows:42px auto auto;column-gap:11px;align-content:start}
+.service-card:after{content:attr(data-step);position:absolute;z-index:-1;right:9px;top:1px;color:rgba(255,255,255,.035);font:800 61px/1 var(--sans);letter-spacing:-5px;pointer-events:none}
+.service-card-highlight{border-color:#496526;background:radial-gradient(ellipse at 98% 100%,#7dff0014,transparent 58%),linear-gradient(145deg,#171b17,#121512 72%)}
+.service-icon{grid-column:1;grid-row:1;width:42px;height:42px;margin:0;border:1px solid #38591e;border-radius:13px;background:linear-gradient(145deg,#1a2617,#151c13);display:grid;place-items:center}
+.service-icon svg{width:21px;height:21px;fill:none;stroke:var(--yellow);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.service-label{grid-column:2;grid-row:1;align-self:center;display:flex;align-items:center;gap:7px;font:700 8px var(--mono);letter-spacing:.55px;color:#92998e}
+.service-label:before{content:"";width:23px;height:1px;background:#597a31;flex:0 0 23px}
+.service-card h3{grid-column:1/-1;grid-row:2;margin:11px 0 4px;color:#f4f4f1;font-size:16px;line-height:1.22;letter-spacing:-.25px}
+.service-card>p{grid-column:1/-1;grid-row:3;margin:0;color:#adb2a9;font-size:10.5px;line-height:1.45}
+.service-footer{display:flex;align-items:center;gap:9px;margin-top:13px;padding-top:12px;border-top:1px solid #292e29;color:#d7ddd0;font-size:10px;font-weight:600}
+.service-footer-check{width:22px;height:22px;flex:0 0 22px;border:1px solid #365324;border-radius:50%;background:#182415;color:var(--yellow);display:grid;place-items:center;font-size:12px}
+.service-footer-brand{margin-left:auto;color:#85907c;font:8px var(--mono);letter-spacing:.55px;white-space:nowrap}
 .hero-service-art .art-plus{z-index:1}
 @media(min-width:641px) and (max-width:950px){
  .hero{height:auto!important;min-height:0!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;padding-top:72px;padding-bottom:76px}
@@ -1796,15 +1805,23 @@ section[id],.section[id]{scroll-margin-top:96px}
 @media(max-width:640px){
  .hero{height:auto!important;min-height:0!important;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto auto!important;padding-bottom:44px}
  .hero-service-art{grid-row:2;height:auto!important;min-height:0;margin-top:20px}
- .hero-service-panel{width:100%;padding:18px;border-radius:22px}
- .hero-service-heading h2{font-size:19px}
- .hero-service-heading>p{margin-bottom:14px;font-size:11px}
- .service-grid{grid-template-columns:minmax(0,1fr);gap:8px}
- .service-card{min-height:80px;padding:12px;display:grid;grid-template-columns:42px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:11px;align-items:center}
- .service-icon{grid-column:1;grid-row:1/4;width:40px;height:40px;margin:0;border-radius:13px}
- .service-label{grid-column:2;grid-row:1;align-self:end;font-size:8px}
- .service-card h3{grid-column:2;grid-row:2;margin:3px 0 2px;font-size:14px}
- .service-card>p{grid-column:2;grid-row:3;font-size:10px;line-height:1.4}
+ .hero-service-panel{width:100%;padding:18px 15px 14px;border-radius:22px}
+ .hero-service-top{align-items:flex-start;gap:8px;padding-bottom:13px}
+ .hero-service-heading h2{font-size:19px;margin-top:9px}
+ .hero-service-heading>p{margin:0;font-size:10px}
+ .service-head-pill{gap:5px;padding:6px 7px;font-size:7px}
+ .service-head-pill i{width:16px;height:16px;font-size:10px}
+ .service-grid{grid-template-columns:minmax(0,1fr);gap:7px;margin-top:12px}
+ .service-card{min-height:77px;padding:10px;grid-template-columns:38px minmax(0,1fr);grid-template-rows:17px auto auto;column-gap:10px;border-radius:15px}
+ .service-card:after{display:none}
+ .service-icon{grid-column:1;grid-row:1/4;width:36px;height:36px;border-radius:12px}
+ .service-icon svg{width:19px;height:19px}
+ .service-label{grid-column:2;grid-row:1;font-size:7px}
+ .service-label:before{width:16px;flex-basis:16px}
+ .service-card h3{grid-column:2;grid-row:2;margin:2px 0;font-size:13px}
+ .service-card>p{grid-column:2;grid-row:3;font-size:9px;line-height:1.3}
+ .service-footer{margin-top:10px;padding-top:10px;font-size:9px}
+ .service-footer-brand{display:none}
  .hero-caption-row{display:none!important}
 }
 </style>
@@ -1837,13 +1854,14 @@ section[id],.section[id]{scroll-margin-top:96px}
 <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
 <span class="art-plus plus-one" aria-hidden="true">+</span><span class="art-plus plus-two" aria-hidden="true">+</span>
 <div class="hero-service-panel">
-<div class="hero-service-heading"><span>СЕРВІС POWERMAG</span><h2>Зручно на кожному етапі</h2><p>Від вибору товару до отримання замовлення</p></div>
+<div class="hero-service-top"><div class="hero-service-heading"><span>СЕРВІС POWERMAG</span><h2>Зручно на кожному етапі</h2><p>Від вибору товару — до отримання замовлення.</p></div><div class="service-head-pill"><i>✓</i> 04 ПЕРЕВАГИ</div></div>
 <div class="service-grid">
-<article class="service-card"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v11H3zM14 11h4l3 4v3h-7zM7.5 18.5a1.5 1.5 0 1 0 0 .01M18 18.5a1.5 1.5 0 1 0 0 .01"/></svg></span><span class="service-label">01 / ДОСТАВКА</span><h3>По Україні</h3><p>Нова пошта у зручне відділення</p></article>
-<article class="service-card"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9h.01M18 15h.01"/></svg></span><span class="service-label">02 / ОПЛАТА</span><h3>При отриманні</h3><p>Або перед відправленням після підтвердження</p></article>
-<article class="service-card"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 12 3.5 3.5L17 9"/></svg></span><span class="service-label">03 / ПІДТВЕРДЖЕННЯ</span><h3>Менеджер на зв’язку</h3><p>Підтвердить деталі замовлення</p></article>
-<article class="service-card service-card-highlight"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 8 3v5c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="m8.5 12 2.3 2.4 4.8-5"/></svg></span><span class="service-label">04 / ГАРАНТІЯ</span><h3>1 рік гарантії</h3><p>На всі товари PowerMag</p></article>
+<article class="service-card" data-step="01"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v11H3zM14 11h4l3 4v3h-7zM7.5 18.5a1.5 1.5 0 1 0 0 .01M18 18.5a1.5 1.5 0 1 0 0 .01"/></svg></span><span class="service-label">ДОСТАВКА</span><h3>По Україні</h3><p>Нова пошта — у зручне відділення.</p></article>
+<article class="service-card" data-step="02"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 9h.01M18 15h.01"/></svg></span><span class="service-label">ОПЛАТА</span><h3>Два способи оплати</h3><p>При отриманні або перед відправленням після підтвердження.</p></article>
+<article class="service-card" data-step="03"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2h-8l-5 2v-2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="m8 12 2.5 2.5L16 9"/></svg></span><span class="service-label">ПІДТВЕРДЖЕННЯ</span><h3>Менеджер на зв’язку</h3><p>Узгодить замовлення, наявність і вартість доставки.</p></article>
+<article class="service-card service-card-highlight" data-step="04"><span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></span><span class="service-label">ГАРАНТІЯ</span><h3>1 рік на всі товари</h3><p>Гарантія PowerMag на кожен товар.</p></article>
 </div>
+<div class="service-footer"><span class="service-footer-check" aria-hidden="true">✓</span><span>Деталі замовлення менеджер підтвердить до відправлення.</span><span class="service-footer-brand">POWERMAG&nbsp; / &nbsp;ЗАРЯД ПОРУЧ</span></div>
 </div></div> <div class="hero-caption-row" aria-label="Гасло PowerMag"><div class="hero-foot"><i></i> ЗАРЯДИ ЗАВЧАСНО — МАЙ ЕНЕРГІЮ ПРО ЗАПАС</div><div class="art-label">ПІДГОТУЙСЯ ДО ВІДКЛЮЧЕНЬ <span>↗</span></div></div> <a class="scroll-link" href="#catalog">↓</a>
 </section>
 
