@@ -474,5 +474,23 @@
   <g:brand>Hoco</g:brand>
   <g:gtin>6942007677059</g:gtin>
  </item>
+<item>
+  <g:id>6942007647021</g:id>
+  <g:title>Павербанк Hoco DB160 Astrum</g:title>
+  <g:description>Великий запас для відключень і поїздок — 60 000 мА·год. До 100 Вт для сумісних ноутбуків і гаджетів.</g:description>
+  <g:link>https://powermag.onrender.com/?product=6942007647021&amp;article=DB160-Astrum</g:link>
+  <g:image_link>https://powermag.onrender.com/assets/products/mobimag/6942007647021-1.webp</g:image_link>
+  <g:additional_image_link>https://powermag.onrender.com/assets/products/mobimag/6942007647021-2.webp</g:additional_image_link>
+  <g:additional_image_link>https://powermag.onrender.com/assets/products/mobimag/6942007647021-3.webp</g:additional_image_link>
+  <g:additional_image_link>https://powermag.onrender.com/assets/products/mobimag/6942007647021-4.webp</g:additional_image_link>
+  <g:additional_image_link>https://powermag.onrender.com/assets/products/mobimag/6942007647021-5.webp</g:additional_image_link>
+  <g:additional_image_link>https://powermag.onrender.com/assets/products/mobimag/6942007647021-6.webp</g:additional_image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>4295.00 UAH</g:price>
+  <g:condition>new</g:condition>
+  <g:product_type>Павербанки</g:product_type>
+  <g:brand>Hoco</g:brand>
+  <g:gtin>6942007647021</g:gtin>
+ </item>
 </channel>
 </rss>
