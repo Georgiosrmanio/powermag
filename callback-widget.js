@@ -30,7 +30,8 @@
   root.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden)open(false)});
   form.addEventListener('submit',async e=>{
     e.preventDefault();
-    const digits=phone.value.replace(/\D/g,'');
+    const rawDigits=phone.value.replace(/\D/g,'');
+    const digits=/^0\d{9}$/.test(rawDigits) ? '38'+rawDigits : rawDigits;
     if(!/^380\d{9}$/.test(digits)){status.textContent='Вкажіть номер у форматі +380 XX XXX XX XX.';return;}
     submit.disabled=true;status.textContent='Надсилаємо…';
     try{
