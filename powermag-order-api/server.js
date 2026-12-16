@@ -72,7 +72,7 @@ const server = http.createServer(async (req, res) => {
     return reply(res, 200, { ok: true, service: "powermag-orders-api" });
   }
 
-  if (req.method === "OPTIONS" && (path === "/api/order" || path === "/api/review")) {
+  if (req.method === "OPTIONS" && (path === "/api/order" || path === "/api/review" || path === "/api/callback")) {
     if (origin !== ALLOWED_ORIGIN) return reply(res, 403, { ok: false });
     res.writeHead(204, {
       "access-control-allow-origin": ALLOWED_ORIGIN,
@@ -84,7 +84,7 @@ const server = http.createServer(async (req, res) => {
     return res.end();
   }
 
-  if (req.method !== "POST" || (path !== "/api/order" && path !== "/api/review")) {
+  if (req.method !== "POST" || (path !== "/api/order" && path !== "/api/review" && path !== "/api/callback")) {
     return reply(res, 404, { ok: false, code: "not_found" });
   }
   if (origin !== ALLOWED_ORIGIN) return reply(res, 403, { ok: false, code: "origin_not_allowed" });
@@ -98,6 +98,29 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (clean(data.website, 200)) return reply(res, 200, { ok: true }, origin);
+
+  if (path === "/api/callback") {
+    const phone = clean(data.phone, 40);
+    const digits = phone.replace(/\D/g, "");
+    if (!/^380\d{9}$/.test(digits) || data.consent !== true)
+      return reply(res, 400, { ok: false, code: "invalid_phone" }, origin);
+    const token = process.env.TELEGRAM_BOT_TOKEN;
+    const chatId = process.env.TELEGRAM_CHAT_ID;
+    if (!token || !chatId) return reply(res, 503, { ok: false, code: "not_configured" }, origin);
+    try {
+      const response = await fetch("https://api.telegram.org/bot" + token + "/sendMessage", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ chat_id: chatId, text: "📞 Запит на зворотний дзвінок — PowerMag\nТелефон: +" + digits }),
+        signal: AbortSignal.timeout(10000)
+      });
+      const result = await response.json();
+      if (!response.ok || !result.ok) return reply(res, 502, { ok: false, code: "telegram_delivery_failed" }, origin);
+      return reply(res, 200, { ok: true }, origin);
+    } catch {
+      return reply(res, 502, { ok: false, code: "telegram_unavailable" }, origin);
+    }
+  }
 
   if (path === "/api/review") {
     const name = clean(data.name, 60);
