@@ -1956,6 +1956,23 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(max-width:340px){#catalog .products{grid-template-columns:1fr!important}.pm-hero .hero-actions .button{width:100%!important}.pm-trust-item small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.pm-feature,#catalog .product-card,.pm-hero .button{transition:none!important;transform:none!important}}
 </style>
+
+<style id="powermag-new-year-promo">
+.pm-hero .pm-promo{position:relative;isolation:isolate;display:flex;align-items:center;min-width:0;min-height:clamp(300px,31vw,445px);padding:clamp(28px,3.6vw,54px);overflow:hidden;border:1px solid #52763b;border-radius:26px;background:radial-gradient(ellipse at 95% 5%,#497b2b 0%,transparent 52%),linear-gradient(135deg,#1b2e19 0%,#101a10 58%,#172416 100%);box-shadow:0 18px 60px #0005}
+.pm-hero .pm-promo::after{content:"";position:absolute;inset:auto -28% -64% auto;width:90%;aspect-ratio:1;border:1px solid #b4fa3830;border-radius:50%;box-shadow:0 0 0 24px #b4fa380d,0 0 0 52px #b4fa3809;z-index:-1;pointer-events:none}
+.pm-hero .pm-promo-percent{position:absolute;z-index:-1;right:-9px;top:-49px;font:900 clamp(185px,20vw,300px)/1 system-ui,sans-serif;letter-spacing:-.12em;color:#b4fa38;opacity:.11;transform:rotate(-13deg);user-select:none;pointer-events:none}
+.pm-hero .pm-promo-copy{width:100%;position:relative;z-index:1}
+.pm-hero .pm-promo h2{font:850 clamp(36px,4.15vw,62px)/1.04 system-ui,sans-serif!important;letter-spacing:-.055em!important;margin:0 0 19px!important;color:#f5f9f3!important;text-transform:uppercase}
+.pm-hero .pm-promo h2 span{display:inline-block;color:var(--pm-accent)!important;text-shadow:0 3px 30px #b4fa3826}
+.pm-hero .pm-promo p{max-width:340px;margin:0 0 27px!important;color:#d0dec9!important;font:400 clamp(15px,1.25vw,18px)/1.58 system-ui,sans-serif!important}
+.pm-hero .pm-promo-cta{display:inline-flex;align-items:center;justify-content:space-between;gap:18px;max-width:100%;min-height:52px;padding:13px 19px;border:1px solid var(--pm-accent);border-radius:11px;background:var(--pm-accent);color:#17220e!important;font:750 14px/1.25 system-ui,sans-serif;text-decoration:none!important;transition:filter .2s,transform .2s}
+.pm-hero .pm-promo-cta:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.pm-hero .pm-promo-cta span{font-size:21px;line-height:1;flex:none}
+@media(max-width:1050px){.pm-hero .pm-promo{padding:28px}.pm-hero .pm-promo h2{font-size:clamp(34px,4.2vw,48px)!important}}
+@media(max-width:760px){.pm-hero .pm-promo{min-height:0;border-radius:19px;padding:28px 22px;}.pm-hero .pm-promo h2{font-size:clamp(36px,9vw,49px)!important;margin-bottom:13px!important}.pm-hero .pm-promo p{font-size:15px!important;margin-bottom:21px!important}.pm-hero .pm-promo-cta{min-height:48px;padding:12px 15px;font-size:13px}.pm-hero .pm-promo-percent{top:-37px;right:-10px;font-size:220px}}
+@media(max-width:340px){.pm-hero .pm-promo{padding:24px 18px}.pm-hero .pm-promo h2{font-size:32px!important}.pm-hero .pm-promo-cta{gap:9px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.pm-hero .pm-promo-cta{transition:none;transform:none}}
+</style>
 </head>
 <body>
 <div class="pm-holiday-garland" aria-hidden="true"></div>
@@ -1974,10 +1991,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
     <p>Павербанки, безперебійники для роутера та зарядні рішення для дому й дороги.</p>
     <div class="hero-actions"><a class="button" href="#catalog">Перейти до каталогу <span aria-hidden="true">→</span></a><a class="button secondary" href="#how">Як замовити</a></div>
   </div>
-  <a class="pm-feature" href="?product=6942007635981" data-product="6942007635981" aria-label="Переглянути Hoco DB03 Max Centurion">
-    <div class="pm-feature-visual"><img src="/assets/products/mobimag/6942007635981-1.webp" alt="Павербанк Hoco DB03 Max Centurion" width="1000" height="1000" fetchpriority="high"/><span class="pm-feature-label">HOCO</span></div>
-    <div class="pm-feature-content"><div><small>Потужний павербанк</small><strong>DB03 Max Centurion</strong><div class="pm-feature-specs"><span>100 000 мА·год</span><span>65 Вт</span><span>Ліхтар</span></div></div><span class="pm-feature-arrow" aria-hidden="true">↗</span></div>
-  </a>
+  <aside class="pm-promo" aria-labelledby="pm-promo-title">
+    <div class="pm-promo-percent" aria-hidden="true">%</div>
+    <div class="pm-promo-copy">
+      <h2 id="pm-promo-title">Новорічні<br><span>знижки</span></h2>
+      <p>Обирайте вигідні пропозиції на павербанки та зарядні аксесуари.</p>
+      <a class="pm-promo-cta" href="#catalog">Переглянути пропозиції <span aria-hidden="true">→</span></a>
+    </div>
+  </aside>
 </section>
 <section class="pm-trust" aria-label="Переваги PowerMag">
   <div class="pm-trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v11H3zM14 11h4l3 4v3h-7z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="18" cy="19" r="1.5"/></svg><div><strong>Доставка по Україні</strong><small>Новою поштою</small></div></div>
